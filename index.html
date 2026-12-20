@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Management - CRUD</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h2>Student Management</h2>
+
+  <form id="studentForm">
+    <div class="form-group">
+      <input type="text" id="studentId" placeholder="Student ID" required />
+    </div>
+    <div class="form-group">
+      <input type="text" id="studentName" placeholder="Student Name" required />
+    </div>
+    <div class="form-group">
+      <input type="number" id="studentAge" placeholder="Student Age" min="1" required />
+    </div>
+    <div class="form-group">
+      <select id="studentGender" required>
+        <option value="">Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+      </select>
+    </div>
+    <button type="submit" id="submitBtn" class="btn-submit">Add Student</button>
+    <button type="button" id="cancelBtn" class="btn-cancel" style="display:none;">Cancel</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Gender</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="studentTableBody"></tbody>
+  </table>
+
+  <script src="app.js"></script>
+</body>
+</html>
